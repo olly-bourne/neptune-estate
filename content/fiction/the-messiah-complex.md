@@ -8,11 +8,11 @@ title = 'The Messiah Complex'
 
 <!--more-->
 
----
->God is real, he's just very busy with paperwork right now
----
 
-**1**
+*God is real, he's just very busy with paperwork right now.*
+
+---
+## One
 
 Simon watched as the bright orange float began to bob up and down, breaking the surface of the canal.
 
@@ -25,14 +25,14 @@ The next five seconds happened incredibly quickly. The man met Simon’s eye, a 
 A heat pierced Simon’s right calf as he briefly registered a red mist and explosion while succumbing to the dark.
 
 ---
-**2**
+## Two
 
 Bright lights, thankfully only blue and red ones, permeated an otherwise very comfortable state of rest. Simon saw himself floating in crystal waters, talking with fish who whispered secrets of the universe into his ears.
 
 After what felt like an age, he noticed that the water levels were receding as he floated slowly towards an almighty maelstrom in the distance.
 
 ---
-**3**
+## Three
 
 Simon sat opposite Dr Hamyln as they both shifted on the squeaky blue chairs of the psychologist’s office. He had very big nostrils with lots of protruding grey hairs, a feature that put Simon at ease in a very peculiar sort of way.
 
@@ -53,7 +53,7 @@ Simon could recount at least five occasions when someone had rightfully earned h
 ‘And what does this pattern mean to you?’
 
 ---
-**4**
+## Four
 
 Simon shuffled out of the door, trying to manoeuvre in the least awkward fashion he could. It hadn’t healed yet, and the physiotherapist wasn’t entirely sure how he was walking, but his leg was still a little bit stiff from the shrapnel wound.
 
@@ -66,7 +66,7 @@ The use of his family name caught Simon off guard, and his eyes narrowed as he q
 “I hope you’ll forgive the intrusion”, said the stranger. “I read about you in the news and wondered if you’d mind having a little chat about what happened?”
 
 ---
-**5**
+## Five
 
 Simon sat on the faux leather stool as he imbibed the comforting must of the pub. He wasn’t a drinker and had surprised himself with his readiness to join the stranger for a pint. They had an easing quality to them.
 
@@ -83,7 +83,7 @@ Simon shifted on his seat and pushed his pint away by a centimetre. The stranger
 “Ah yes, I see what you mean. No, I haven’t seen your medical files, those are secret and secure. I’ve seen, well, your ‘file’ if you take my meaning. The file that lets us know if you’re good or evil, blessed or damned, a carpenter or a stonemason. You know, that type of thing”.
 
 ---
-**6**
+## Six
 
 Simon and the stranger walked down the canal towpath, away from the fishing spot, as the sky turned to a dusky shade of pink.
 
@@ -94,7 +94,7 @@ Simon’s foot scraped across the gravel as the pair ambled into the verge to le
 “Yeah, we’ve made some real cock ups over the last five hundred years or so. We have scientologists in the afterlife now you know. Both floors as well, which we don’t quite understand. He works in mysterious ways; is the line we get anytime we ask for an explanation”.
 
 ---
-**7**
+## Seven
 
 Simon crawled into bed, exhausted after his first day at the Divine Being Assessment Centre.
 
@@ -113,7 +113,7 @@ He inferred that messiahs had been through the assessment thanks to a Stranger w
 Simon closed his eyes. He needed the rest.
 
 ---
-**8**
+## Eight
 
 A bead of sweat dripped down Simon’s cheek. He still hadn’t quite figured out the point of the bleep tests, but he was happy to see that his score had increased to a nine on what he estimated was his fifteenth go.
 
@@ -130,7 +130,7 @@ They turned a corner and passed a series of office doors. Simon had noted a part
 Simon wasn’t sure he believed him.
 
 ---
-**9**
+## Nine
 
 Simon blocked the crowd from his mind. A seemingly infinite set of eyes were on him. Strangers and pending deities watched with bated breath.
 
@@ -141,7 +141,7 @@ His proudest achievement had actually been keeping his appointments with Dr Haml
 His eyes focussed on the coke can. Burst it with his mind, and his trial was over.
 
 ---
-**10**
+## Ten
 
 He stared. The coke can stared back. He felt a growing heat on his forehead.
 
