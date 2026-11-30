@@ -17,11 +17,9 @@ Welcome to my corner of the internet.
 
 ## About me
 
-I've been writing for just under a decade.
+I've written for small DIY startups, big ecommerce firms and large charities - working on marketing and UX strategies too.
 
-I've written for small DIY startups, global ecommerce firms and large charities - working on marketing and UX strategies too.
-
-I like history, being outdoors and swearing at cryptic crosswords.
+I like history, being outdoors and solving cryptic crosswords.
 
 ---
 
