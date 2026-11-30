@@ -80,7 +80,7 @@ form button:hover {
   display: none !important;
 }
 
-.post-content img {
+.post-content img:not(.intro-row img) {
   display: block;
   width: 100%;
   max-width: 300px;
@@ -91,7 +91,7 @@ form button:hover {
 }
 
 @media (min-width: 768px) {
-  .post-content img {
+  .post-content img:not(.intro-row img) {
     float: right;
     margin: 0.3rem 0 1rem 1.5rem;
     max-width: 250px;

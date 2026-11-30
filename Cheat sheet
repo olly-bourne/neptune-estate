@@ -8,7 +8,7 @@ git push
 
 
 git add .
-git commit -m "content updates"
+git commit -m "Content updates"
 git push
 
 
@@ -18,4 +18,4 @@ git commit -m "Moved contact to homepage"
 git push
 
 
-   hugo new resources/small-survery-tagging-spreadsheet.md
+hugo new resources/small-survery-tagging-spreadsheet.md
